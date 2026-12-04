@@ -1,0 +1,28 @@
+# His Secret Obsession Independent Guide
+User-agent: *
+Allow: /
+Disallow: /order/
+
+# Search and AI-search crawlers (explicitly allowed)
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+Disallow: /order/
+
+# Training crawlers: allowed (change to "Disallow: /" to opt out)
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /order/
+
+Sitemap: https://hissecretobsession-co.vercel.app/sitemap.xml
